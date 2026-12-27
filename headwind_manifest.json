@@ -1,14 +1,19 @@
 {
   "title": "HEADWIND",
-  "style": "paper-cut-geometry",
+  "style": "paper-cut geometry",
   "resolution": "1080x1920",
   "fps": 30,
   "duration": 32,
-  "audio": { "voiceover": false, "music": false },
+  "audio": {
+    "voiceover": false,
+    "music": false
+  },
   "beats": [
     {
-      "id": 1, "start": 0, "end": 3,
-      "text": "The wind says no.",
+      "id": 1,
+      "start": 0,
+      "end": 3,
+      "text": "Ветер говорит нет.",
       "clip": "assets/clips/headwind_01.mp4",
       "sfx": [
         { "file": "assets/sfx/wind_swell.wav", "offset": 0.0 },
@@ -16,8 +21,10 @@
       ]
     },
     {
-      "id": 2, "start": 3, "end": 7,
-      "text": "Throw it anyway.",
+      "id": 2,
+      "start": 3,
+      "end": 7,
+      "text": "Всё равно выбрось.",
       "clip": "assets/clips/headwind_02.mp4",
       "sfx": [
         { "file": "assets/sfx/whoosh.wav", "offset": 0.3 },
@@ -26,8 +33,10 @@
       ]
     },
     {
-      "id": 3, "start": 7, "end": 11,
-      "text": "Wait for calm air?",
+      "id": 3,
+      "start": 7,
+      "end": 11,
+      "text": "Ждать спокойствия?",
       "clip": "assets/clips/headwind_03.mp4",
       "sfx": [
         { "file": "assets/sfx/wind_drop.wav", "offset": 0.0 },
@@ -35,8 +44,10 @@
       ]
     },
     {
-      "id": 4, "start": 11, "end": 15,
-      "text": "Calm lets you sink.",
+      "id": 4,
+      "start": 11,
+      "end": 15,
+      "text": "Спокойствие позволяет утонуть.",
       "clip": "assets/clips/headwind_04.mp4",
       "sfx": [
         { "file": "assets/sfx/bass_thud.wav", "offset": 0.6 },
@@ -44,8 +55,10 @@
       ]
     },
     {
-      "id": 5, "start": 15, "end": 19,
-      "text": "Sharpen the fold.",
+      "id": 5,
+      "start": 15,
+      "end": 19,
+      "text": "Заострите складку.",
       "clip": "assets/clips/headwind_05.mp4",
       "sfx": [
         { "file": "assets/sfx/crease_scrape.wav", "offset": 0.4 },
@@ -53,8 +66,10 @@
       ]
     },
     {
-      "id": 6, "start": 19, "end": 24,
-      "text": "Then throw into it.",
+      "id": 6,
+      "start": 19,
+      "end": 24,
+      "text": "Затем бросьте в него.",
       "clip": "assets/clips/headwind_06.mp4",
       "sfx": [
         { "file": "assets/sfx/gust_big.wav", "offset": 0.0 },
@@ -63,8 +78,10 @@
       ]
     },
     {
-      "id": 7, "start": 24, "end": 28,
-      "text": "Resistance is the lift.",
+      "id": 7,
+      "start": 24,
+      "end": 28,
+      "text": "Сопротивление — это лифт.",
       "clip": "assets/clips/headwind_07.mp4",
       "sfx": [
         { "file": "assets/sfx/airy_swell.wav", "offset": 0.0 },
@@ -72,8 +89,10 @@
       ]
     },
     {
-      "id": 8, "start": 28, "end": 32,
-      "text": "Headwinds hold you up.",
+      "id": 8,
+      "start": 28,
+      "end": 32,
+      "text": "Встречный ветер вас задерживает.",
       "clip": "assets/clips/headwind_08.mp4",
       "sfx": [
         { "file": "assets/sfx/wind_soften.wav", "offset": 0.0 },
