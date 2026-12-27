@@ -1,0 +1,81 @@
+{
+  "title": "LOCKED",
+  "style": "neon-blueprint",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "duration": 33,
+  "audio": { "voiceover": false, "music": false },
+  "beats": [
+    {
+      "id": 1, "start": 0, "end": 3,
+      "text": "SIGNAL LOST.",
+      "clip": "assets/clips/locked_01.mp4",
+      "sfx": [
+        { "file": "assets/sfx/pencil_scratch.wav", "offset": 0.0 },
+        { "file": "assets/sfx/static_rise.wav", "offset": 1.0 }
+      ]
+    },
+    {
+      "id": 2, "start": 3, "end": 7,
+      "text": "Every other station looks better.",
+      "clip": "assets/clips/locked_02.mp4",
+      "sfx": [
+        { "file": "assets/sfx/dial_clicks.wav", "offset": 0.0 },
+        { "file": "assets/sfx/chime_pop.wav", "offset": 1.5 }
+      ]
+    },
+    {
+      "id": 3, "start": 7, "end": 11,
+      "text": "You keep switching.",
+      "clip": "assets/clips/locked_03.mp4",
+      "sfx": [
+        { "file": "assets/sfx/ratchet_fast.wav", "offset": 0.0 },
+        { "file": "assets/sfx/tape_rewind.wav", "offset": 2.2 }
+      ]
+    },
+    {
+      "id": 4, "start": 11, "end": 15,
+      "text": "Stay. Even through static.",
+      "clip": "assets/clips/locked_04.mp4",
+      "sfx": [
+        { "file": "assets/sfx/clunk.wav", "offset": 0.0 },
+        { "file": "assets/sfx/static_surge.wav", "offset": 0.8 }
+      ]
+    },
+    {
+      "id": 5, "start": 15, "end": 20,
+      "text": "Still noise.",
+      "clip": "assets/clips/locked_05.mp4",
+      "sfx": [
+        { "file": "assets/sfx/clock_tick.wav", "offset": 0.0 },
+        { "file": "assets/sfx/sub_hum.wav", "offset": 0.5 }
+      ]
+    },
+    {
+      "id": 6, "start": 20, "end": 25,
+      "text": "Hear that?",
+      "clip": "assets/clips/locked_06.mp4",
+      "sfx": [
+        { "file": "assets/sfx/static_dip.wav", "offset": 0.0 },
+        { "file": "assets/sfx/sine_tone.wav", "offset": 1.8 }
+      ]
+    },
+    {
+      "id": 7, "start": 25, "end": 29,
+      "text": "Signal isn't loud. It's locked.",
+      "clip": "assets/clips/locked_07.mp4",
+      "sfx": [
+        { "file": "assets/sfx/lock_click.wav", "offset": 1.2 },
+        { "file": "assets/sfx/bass_drop.wav", "offset": 1.4 }
+      ]
+    },
+    {
+      "id": 8, "start": 29, "end": 33,
+      "text": "Stop scanning.",
+      "clip": "assets/clips/locked_08.mp4",
+      "sfx": [
+        { "file": "assets/sfx/heartbeat_beep.wav", "offset": 0.0 }
+      ]
+    }
+  ]
+}
