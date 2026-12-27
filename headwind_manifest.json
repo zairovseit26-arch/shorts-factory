@@ -1,0 +1,84 @@
+{
+  "title": "HEADWIND",
+  "style": "paper-cut-geometry",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "duration": 32,
+  "audio": { "voiceover": false, "music": false },
+  "beats": [
+    {
+      "id": 1, "start": 0, "end": 3,
+      "text": "The wind says no.",
+      "clip": "assets/clips/headwind_01.mp4",
+      "sfx": [
+        { "file": "assets/sfx/wind_swell.wav", "offset": 0.0 },
+        { "file": "assets/sfx/paper_flutter.wav", "offset": 1.2 }
+      ]
+    },
+    {
+      "id": 2, "start": 3, "end": 7,
+      "text": "Throw it anyway.",
+      "clip": "assets/clips/headwind_02.mp4",
+      "sfx": [
+        { "file": "assets/sfx/whoosh.wav", "offset": 0.3 },
+        { "file": "assets/sfx/flutter_stutter.wav", "offset": 1.0 },
+        { "file": "assets/sfx/paper_thud.wav", "offset": 3.0 }
+      ]
+    },
+    {
+      "id": 3, "start": 7, "end": 11,
+      "text": "Wait for calm air?",
+      "clip": "assets/clips/headwind_03.mp4",
+      "sfx": [
+        { "file": "assets/sfx/wind_drop.wav", "offset": 0.0 },
+        { "file": "assets/sfx/glide_whisper.wav", "offset": 1.0 }
+      ]
+    },
+    {
+      "id": 4, "start": 11, "end": 15,
+      "text": "Calm lets you sink.",
+      "clip": "assets/clips/headwind_04.mp4",
+      "sfx": [
+        { "file": "assets/sfx/bass_thud.wav", "offset": 0.6 },
+        { "file": "assets/sfx/grass_rustle.wav", "offset": 0.8 }
+      ]
+    },
+    {
+      "id": 5, "start": 15, "end": 19,
+      "text": "Sharpen the fold.",
+      "clip": "assets/clips/headwind_05.mp4",
+      "sfx": [
+        { "file": "assets/sfx/crease_scrape.wav", "offset": 0.4 },
+        { "file": "assets/sfx/fingernail_tap.wav", "offset": 2.4 }
+      ]
+    },
+    {
+      "id": 6, "start": 19, "end": 24,
+      "text": "Then throw into it.",
+      "clip": "assets/clips/headwind_06.mp4",
+      "sfx": [
+        { "file": "assets/sfx/gust_big.wav", "offset": 0.0 },
+        { "file": "assets/sfx/paper_rattle.wav", "offset": 0.5 },
+        { "file": "assets/sfx/air_rise.wav", "offset": 2.5 }
+      ]
+    },
+    {
+      "id": 7, "start": 24, "end": 28,
+      "text": "Resistance is the lift.",
+      "clip": "assets/clips/headwind_07.mp4",
+      "sfx": [
+        { "file": "assets/sfx/airy_swell.wav", "offset": 0.0 },
+        { "file": "assets/sfx/steady_flutter.wav", "offset": 0.5 }
+      ]
+    },
+    {
+      "id": 8, "start": 28, "end": 32,
+      "text": "Headwinds hold you up.",
+      "clip": "assets/clips/headwind_08.mp4",
+      "sfx": [
+        { "file": "assets/sfx/wind_soften.wav", "offset": 0.0 },
+        { "file": "assets/sfx/paper_snap.wav", "offset": 2.0 }
+      ]
+    }
+  ]
+}
