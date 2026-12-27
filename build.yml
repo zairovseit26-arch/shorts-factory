@@ -1,0 +1,44 @@
+name: Build Shorts
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: locked
+            dir: .
+            manifest: manifest.json
+            out: locked.mp4
+          - name: headwind
+            dir: headwind
+            manifest: manifest.json
+            out: headwind.mp4
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg and font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      # LOCKED: python3 assemble.py manifest.json locked.mp4
+      # HEADWIND: same script, run from headwind/ so its assets/ paths resolve there
+      - name: Build video
+        working-directory: ${{ matrix.dir }}
+        run: |
+          python3 "$GITHUB_WORKSPACE/assemble.py" ${{ matrix.manifest }} ${{ matrix.out }}
+
+      - name: Upload ${{ matrix.out }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: ${{ matrix.dir }}/${{ matrix.out }}
+          if-no-files-found: error
